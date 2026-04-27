@@ -123,6 +123,14 @@ flowchart TB
 | Edge ↔ App | WebRTC + DataChannel | 30 fps + 事件 | 视频流 + 控制信令 |
 | App → ESP32 | BLE GATT | 50 Hz | v / ω 实时控制 |
 
+### 底盘核心硬件
+
+![alt text](img/ahbot接线图.drawio.svg)
+
+- 电机驱动模块：L298N
+- 电机：N20 带编码器电机
+- 主控板：ESP32-C3
+
 ---
 
 
