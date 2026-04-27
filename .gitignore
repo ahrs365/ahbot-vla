@@ -1,0 +1,59 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# Large checkpoints
+cloud/worker/omnivla-original
+cloud/worker/omnivla-original-balance
+cloud/worker/omnivla-finetuned-cast
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# OpenClaw local plugin runtime artifacts
+integrations/openclaw/ahbot-plugin/node_modules/
+integrations/openclaw/ahbot-plugin/package-lock.json
+
+# Generated deployment artifacts
+scripts/deployment/alicloud/openclaw-ahbot-plugin.generated.json
+
+# ESP-IDF generated artifacts (all firmware subprojects)
+firmware/**/build/
+firmware/**/build.failed.*/
+firmware/**/managed_components/
+firmware/**/.idf_component_manager/
+firmware/**/sdkconfig.old
+
+/ref
