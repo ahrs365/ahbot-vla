@@ -1,8 +1,5 @@
 # ahbot-VLA
 
-**项目主页**：<!-- TODO: 替换成 ahbot 项目站 --> [https://ahbot.example.com](https://ahbot.example.com)
-**作者主页**：<!-- TODO: 替换成你的个人主页 --> [https://your-name.example.com](https://your-name.example.com)
-
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](./LICENSE)
 [![Phase](https://img.shields.io/badge/phase-P1.5-orange)](./docs/CURRENT_PHASE.md)
 [![LLM](https://img.shields.io/badge/LLM-qwen--turbo-brightgreen)](https://help.aliyun.com/zh/dashscope/)
